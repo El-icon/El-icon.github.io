@@ -1,319 +1,1998 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>My Website</title>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8f8f8" />
 
-  <body>
-    <!-- Header -->
-    <section id="header">
-      <div class="header container">
-        <div class="nav-bar">
-          <div class="brand">
-            <a href="#hero">
-              <h1><span>Y</span>usuf <span>N</span>asiru</h1>
-            </a>
-          </div>
-          <div class="nav-list">
-            <div class="hamburger">
-              <div class="bar"></div>
+  <!-- Primary SEO Meta Tags -->
+  <title>El-Icon Studio — Brand Identity, Web Development & Creative Technology</title>
+  <meta name="title" content="El-Icon Studio — Brand Identity, Web Development & Creative Technology" />
+  <meta name="description"
+    content="El-Icon Studio creates thoughtful brand identities, graphic design, custom web development, and digital experiences for ambitious businesses." />
+  <meta name="keywords"
+    content="El-Icon Studio, brand identity, graphic design, web development, creative technology, software developer Nigeria" />
+  <meta name="author" content="El-Icon Studio" />
+  <link rel="canonical" href="https://elicon.studio/" />
+
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/elicon-logo.svg" />
+  <link rel="apple-touch-icon" href="assets/elicon-logo.svg" />
+
+  <!-- Open Graph / Social Media Meta Tags (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://elicon.studio/" />
+  <meta property="og:site_name" content="El-Icon Studio" />
+  <meta property="og:title" content="El-Icon Studio — Design, Development & Digital Experiences" />
+  <meta property="og:description"
+    content="Brand identity, graphic design, web development and digital experiences by El-Icon Studio." />
+  <meta property="og:image" content="https://elicon.studio/assets/elicon-logo.svg" />
+  <meta property="og:locale" content="en_NG" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://elicon.studio/" />
+  <meta name="twitter:title" content="El-Icon Studio — Design, Development & Digital Experiences" />
+  <meta name="twitter:description"
+    content="Brand identity, graphic design, web development and digital experiences by El-Icon Studio." />
+  <meta name="twitter:image" content="https://elicon.studio/assets/elicon-logo.svg" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Performance & Error Handling Scripts -->
+  <script>
+    // Suppress entry animations during first paint/hydration (CLS)
+    document.documentElement.classList.add("boot");
+    addEventListener("load", function () {
+      setTimeout(function () {
+        document.documentElement.classList.remove("boot");
+      }, 400);
+    });
+  </script>
+  <script>
+    addEventListener(
+      "error",
+      function (e) {
+        var t = e.target;
+        if (t && t.tagName === "IMG") {
+          if (t.closest(".prose")) {
+            t.style.display = "none";
+          } else if (t.closest(".blog-media,.post-cover,.stat-img")) {
+            t.onerror = null;
+            t.src =
+              "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=90";
+          }
+        }
+      },
+      true,
+    );
+  </script>
+</head>
+
+<body>
+  <div id="app" data-v-app="">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-wipe" aria-hidden="true">
+      <span class="wipe-mark">EI</span>
+    </div>
+
+    <!------------header-------------->
+    <header id="top" data-v-48510b8f="" class="nav">
+      <div data-v-48510b8f="" class="container nav-inner">
+        <a data-v-48510b8f="" href="index.html" class="router-link-active router-link-exact-active logo"
+          aria-label="El-Icon Studio, home" aria-current="page">
+          <img data-v-48510b8f="" src="assets/elicon-logo.svg" alt="El-Icon Studio" width="180" height="48"
+            class="logo-img" /></a>
+        <nav data-v-48510b8f="" class="nav-links" aria-label="Main navigation">
+          <a data-v-48510b8f="" href="index.html" class="router-link-active router-link-exact-active"
+            aria-current="page">Home</a><a data-v-48510b8f="" href="about.html" class="">About Us</a>
+
+          <!------------What We Do-------------->
+          <div class="dpx-dropdown-container">
+            <!-- Trigger Button -->
+            <button class="dpx-drop-toggle" id="dpx-menu-trigger" aria-haspopup="true" aria-expanded="false">
+              What We Do
+              <span class="dpx-chev">▾</span>
+            </button>
+
+            <!-- Mega Menu Dropdown Panel -->
+            <div class="dpx-mega-menu-dropdown">
+              <div class="dpx-mega-menu-inner">
+
+                <!-- TOP NAVIGATION BAR -->
+                <div class="dpx-dropdown-top-nav">
+                  <span class="dpx-dropdown-header-label">El-icon offers:</span>
+
+                  <button class="dpx-nav-tab-item active" data-tab="services">
+                    <span class="dpx-nav-icon">&lt;&gt;</span> Services
+                  </button>
+
+                  <button class="dpx-nav-tab-item" data-tab="industry">
+                    <span class="dpx-nav-icon">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                      </svg>
+                    </span> By Industry
+                  </button>
+
+                  <button class="dpx-nav-tab-item" data-tab="freeTools">
+                    <span class="dpx-nav-icon">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                      </svg>
+                    </span> Free Tools
+                  </button>
+                </div>
+
+                <!-- CONTENT PANES -->
+                <div class="dpx-dropdown-content-area">
+
+                  <!-- SERVICES PANE -->
+                  <div class="dpx-tab-pane active" id="dpx-pane-services">
+                    <div class="dpx-services-layout">
+                      <!-- Left Side: Write-up & CTA -->
+                      <div class="dpx-services-intro">
+                        <p>
+                          We engineer complete digital ecosystems from high-converting websites and scalable
+                          e-commerce platforms to custom mobile apps and cohesive brand identities. Every solution is
+                          delivered mobile-first, fully SEO-optimized, and effortlessly manageable by your internal
+                          team, complete with seamless Nigerian payment gateway integrations tailored to your business
+                          needs.
+                        </p>
+                        <a href="portfolio.html" class="dpx-cta-red-btn">See our work</a>
+                      </div>
+
+                      <!-- Right Side: 3-Column Services Grid -->
+                      <div class="dpx-services-grid-3col">
+                        <a href="web-design-in-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Web Design Nigeria</h4>
+                          <p>Fast, mobile-first business websites<br>built to rank and convert.</p>
+                        </a>
+                        <a href="ecommerce-website-designer.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> eCommerce</h4>
+                          <p>Online stores with Paystack and<br>Flutterwave checkout that customers finish.</p>
+                        </a>
+                        <a href="ui-ux.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> UI/UX Design</h4>
+                          <p>Interfaces and user flows designed<br>around how people actually behave.</p>
+                        </a>
+                        <a href="branding-creative.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Branding & Creative</h4>
+                          <p>Logos, identity systems and brand<br>guidelines that hold up everywhere.</p>
+                        </a>
+                        <a href="graphic-designers.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Graphic Design</h4>
+                          <p>Print, social and marketing design that<br>stays on-brand at any size.</p>
+                        </a>
+                        <a href="seo-services-in-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> SEO Services</h4>
+                          <p>Technical SEO, content and local search<br>that grows organic traffic.</p>
+                        </a>
+                        <a href="motion-graphics-service.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Motion Graphics</h4>
+                          <p>Explainers, adverts and animated brand<br>assets that hold attention.</p>
+                        </a>
+                        <a href="convert-website-to-app.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Convert Website to App</h4>
+                          <p>Turn your existing website into an<br>installable Android and iOS app.</p>
+                        </a>
+                        <a href="mobile-app-development.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Mobile App Development</h4>
+                          <p>Custom Android and iOS apps built<br>from scratch for your business.</p>
+                        </a>
+                        <a href="website-maintenance-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Website Maintenance</h4>
+                          <p>Updates, backups, security and content<br>edits, handled monthly.</p>
+                        </a>
+                        <a href="google-ads-management-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Google Ads / PPC</h4>
+                          <p>Search and social ad campaigns<br>measured in Naira, not clicks.</p>
+                        </a>
+                        <a href="social-media-marketing-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Social Media Marketing</h4>
+                          <p>Strategy, content and community<br>management that drives enquiries.</p>
+                        </a>
+                        <a href="content-marketing-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Content Marketing</h4>
+                          <p>Articles and guides that rank, get cited,<br>and keep working.</p>
+                        </a>
+                        <a href="software-development-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Software Development</h4>
+                          <p>Web applications, portals and internal<br>platforms built around your workflow.</p>
+                        </a>
+                        <a href="outsource-web-development-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Outsource to Nigeria</h4>
+                          <p>A Lagos web and app team for<br>businesses and agencies abroad.</p>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- BY INDUSTRY PANE -->
+                  <div class="dpx-tab-pane" id="dpx-pane-industry" style="display: none;">
+                    <div class="dpx-services-layout">
+                      <!-- Left Side: Write-up & CTA -->
+                      <div class="dpx-services-intro">
+                        <p>
+                          A Real Estate website serves a completely different purpose than a logistics platform. Having
+                          built solutions across different sectors, every page showcases authentic client projects
+                          never stock imagery.
+                        </p>
+                        <a href="website-design-by-industry.html" class="dpx-cta-red-btn">Browse all industries</a>
+                      </div>
+
+                      <!-- Right Side: 3-Column Industry Grid -->
+                      <div class="dpx-services-grid-3col">
+                        <a href="church-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Churches & Ministries</h4>
+                          <p>Websites for churches<br>& ministries</p>
+                        </a>
+                        <a href="hospital-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Hospitals & Healthcare</h4>
+                          <p>Websites for clinics, hospitals & health<br>services</p>
+                        </a>
+                        <a href="real-estate-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Real Estate & Property</h4>
+                          <p>Websites for realtors & property firms</p>
+                        </a>
+                        <a href="hotel-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Hotels & Hospitality</h4>
+                          <p>Websites for hotels, resorts & shortlets</p>
+                        </a>
+                        <a href="restaurant-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Restaurants & Food</h4>
+                          <p>Websites for restaurants & food brands</p>
+                        </a>
+                        <a href="logistics-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Logistics & Haulage</h4>
+                          <p>Websites for logistics & delivery<br>companies</p>
+                        </a>
+                        <a href="ngo-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> NGOs & Foundations</h4>
+                          <p>Websites for NGOs, foundations &<br>nonprofits</p>
+                        </a>
+                        <a href="travel-agency-website.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Travel & Tourism</h4>
+                          <p>Websites for travel agencies & tour<br>operators</p>
+                        </a>
+                        <a href="oil-and-gas-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Oil, Gas & Energy</h4>
+                          <p>Websites for energy & industrial firms</p>
+                        </a>
+                        <a href="fintech-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Fintech & Financial Services</h4>
+                          <p>Websites for fintechs, lenders &<br>advisors</p>
+                        </a>
+                        <a href="fashion-ecommerce-website.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Fashion & Retail</h4>
+                          <p>Online stores for fashion & retail brands</p>
+                        </a>
+                        <a href="salon-website-design.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Salons, Spas & Barbers</h4>
+                          <p>Websites for salons, spas & grooming<br>brands</p>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- FREE TOOLS PANE -->
+                  <div class="dpx-tab-pane" id="dpx-pane-freeTools" style="display: none;">
+                    <div class="dpx-services-layout">
+                      <!-- Left Side: Write-up & CTA -->
+                      <div class="dpx-services-intro">
+                        <p>
+                          Essential utilities crafted for businesses, designed without compromise: zero
+                          signups, zero watermarks, and zero uploads. Everything runs securely in your browser with
+                          absolute data privacy.
+                        </p>
+                        <a href="tools.html" class="dpx-cta-red-btn">All free tools</a>
+                      </div>
+
+                      <!-- Right Side: 3-Column Free Tools Grid -->
+                      <div class="dpx-services-grid-3col">
+                        <a href="free-invoice-generator.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Invoice Generator</h4>
+                          <p>Create & download PDF invoices</p>
+                        </a>
+                        <a href="merge-pdf.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Merge PDF</h4>
+                          <p>Combine PDFs into one file</p>
+                        </a>
+                        <a href="pdf-editor.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> PDF Editor</h4>
+                          <p>Edit PDF text, images & pages</p>
+                        </a>
+                        <a href="qr-code-generator.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> QR Code Generator</h4>
+                          <p>Links, WiFi, vCard, WhatsApp & bulk</p>
+                        </a>
+                        <a href="website-cost-calculator.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Cost Calculator</h4>
+                          <p>Itemised ₦ estimate for a website or<br>mobile app</p>
+                        </a>
+                        <a href="website-design-cost-nigeria.html" class="dpx-service-item">
+                          <h4><span class="dpx-bullet">›</span> Website Cost Guide</h4>
+                          <p>What websites really cost in Nigeria, by<br>type</p>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
             </div>
-            <ul>
-              <li><a href="#hero" data-after="Home">Home</a></li>
-              <li><a href="#services" data-after="Service">Services</a></li>
-              <li><a href="#projects" data-after="Projects">Projects</a></li>
-              <li><a href="#about" data-after="About">About</a></li>
-              <li><a href="#contact" data-after="Contact">Contact</a></li>
-            </ul>
           </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Header -->
+          <!------------What We Do-------------->
 
-    <!-- Hero Section  -->
-    <section id="hero">
-      <div class="hero container">
-        <div>
-          <h1>Hello, <span></span></h1>
-          <h1>My Name is <span></span></h1>
-          <h1>Yusuf Nasiru <span></span></h1>
-          <a href="#projects" type="button" class="cta">Portfolio</a>
-        </div>
-      </div>
-    </section>
-    <!-- End Hero Section  -->
 
-    <!-- Service Section -->
-    <section id="services">
-      <div class="services container">
-        <div class="service-top">
-          <h1 class="section-title">Serv<span>i</span>ces</h1>
-          <p>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum
-            deleniti maiores pariatur assumenda quas magni et, doloribus quod
-            voluptate quasi molestiae magnam officiis dolorum, dolor provident
-            atque molestias voluptatum explicabo!
-          </p>
-        </div>
-        <div class="service-bottom">
-          <div class="service-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/services.png"
-              />
+          <a data-v-48510b8f="" href="portfolio.html" class="">Portfolio</a><a data-v-48510b8f=""
+            href="affordable-website-design.html" class="">Packages</a>
+          <!-- <a data-v-48510b8f="" href="blog.html" class="">Blog</a> -->
+          <a data-v-48510b8f="" href="contact.html" class="">Contact</a>
+          <a data-v-48510b8f="" href="start_a_project.html" class="btn btn-primary nav-cta">
+            Start Your Project</a>
+          <button data-v-48510b8f="" class="theme-toggle" title="Theme: Auto (day in Lagos) — click to change"
+            aria-label="Theme: Auto (day in Lagos) — click to change">
+            <span data-v-48510b8f="" class="tt-auto"><svg data-v-48510b8f="" width="14" height="14" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path
+                  d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4">
+                </path>
+              </svg><small data-v-48510b8f="">auto
+              </small></span>
+          </button>
+        </nav>
+        <button data-v-48510b8f="" class="burger" aria-expanded="false" aria-label="Toggle menu">
+          <span data-v-48510b8f=""></span><span data-v-48510b8f=""></span><span data-v-48510b8f=""></span>
+        </button>
+      </div>
+    </header>
+    <!------------header-------------->
+
+    <div class="page-shell">
+      <main id="main">
+        <div data-v-3316bf51="" class="">
+
+          <section id="home" data-v-3316bf51="" class="hero sec-dark">
+            <div data-v-3316bf51="" class="hero-scrim" aria-hidden="true"></div>
+            <!-- Original, full-frame SVG motion sequence; no reference video or portfolio images are used. -->
+            <div class="hero-cinema" aria-hidden="true">
+              <div class="hero-cinema__scene hero-cinema__scene--web">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="cinema-web-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#16131a" />
+                      <stop offset="1" stop-color="#4a1820" />
+                    </linearGradient>
+                    <linearGradient id="cinema-web-page" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#fff5e9" />
+                      <stop offset="1" stop-color="#e7c7b2" />
+                    </linearGradient>
+                    <radialGradient id="cinema-web-orb">
+                      <stop stop-color="#ff9881" />
+                      <stop offset=".72" stop-color="#ee3c42" />
+                      <stop offset="1" stop-color="#9d1727" />
+                    </radialGradient>
+                    <filter id="cinema-web-shadow" x="-.4" y="-.4" width="1.8" height="1.8">
+                      <feGaussianBlur in="SourceAlpha" stdDeviation="24" />
+                      <feOffset dy="24" />
+                      <feComponentTransfer>
+                        <feFuncA type="linear" slope=".35" />
+                      </feComponentTransfer>
+                      <feMerge>
+                        <feMergeNode />
+                        <feMergeNode in="SourceGraphic" />
+                      </feMerge>
+                    </filter>
+                  </defs>
+                  <path fill="url(#cinema-web-bg)" d="M0 0h1440v900H0z" />
+                  <circle cx="1150" cy="410" r="390" fill="#e52b3c" opacity=".14" />
+                  <path d="M618 0h822v900H723c92-137 113-251 64-376C730 343 673 181 618 0Z"
+                    fill="url(#cinema-web-page)" />
+                  <path d="M734 0h706v72H734z" fill="#fffaf4" />
+                  <circle cx="775" cy="36" r="5" fill="#ef4b51" />
+                  <circle cx="794" cy="36" r="5" fill="#e5b34d" />
+                  <circle cx="813" cy="36" r="5" fill="#69ad83" />
+                  <text x="858" y="42" fill="#2c2424" font-size="12" font-weight="700" letter-spacing="3">EL—ICON /
+                    DIGITAL STUDIO</text>
+                  <text x="785" y="183" fill="#583d39" font-size="13" font-weight="700" letter-spacing="4">WEBSITE
+                    DESIGN · LAGOS</text>
+                  <text x="776" y="286" fill="#211e1d" font-size="78" font-weight="800" letter-spacing="-6">MAKE</text>
+                  <text x="776" y="368" fill="#211e1d" font-size="78" font-weight="800" letter-spacing="-6">ROOM</text>
+                  <text x="776" y="450" fill="#211e1d" font-size="78" font-weight="800" letter-spacing="-6">FOR</text>
+                  <text x="776" y="532" fill="#211e1d" font-size="78" font-weight="800" letter-spacing="-6">MORE.</text>
+                  <path d="M787 571h310" stroke="#382c29" stroke-opacity=".25" />
+                  <text x="788" y="604" fill="#65534e" font-size="15">A bold digital home for what comes next.</text>
+                  <g class="cinema-web-object" filter="url(#cinema-web-shadow)">
+                    <circle cx="1207" cy="495" r="176" fill="url(#cinema-web-orb)" />
+                    <path d="M1085 489c54-104 169-133 257-68-18 126-98 212-225 226-55-41-70-97-32-158Z" fill="#ffb5a1"
+                      opacity=".72" />
+                    <path d="M1118 383c68 24 126 86 154 164" fill="none" stroke="#ffe8db" stroke-width="2"
+                      opacity=".68" />
+                  </g>
+                  <path d="M137 753h441" stroke="#f4d8c8" stroke-opacity=".2" />
+                  <text x="138" y="790" fill="#f3d9ce" font-size="12" letter-spacing="4">01 / WEB DESIGN &amp;
+                    DEVELOPMENT</text>
+                  <text x="1332" y="790" fill="#f3d9ce" font-size="12" letter-spacing="3">01 — 05</text>
+                </svg>
+              </div>
+              <div class="hero-cinema__scene hero-cinema__scene--app">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="cinema-app-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#131522" />
+                      <stop offset=".55" stop-color="#31204a" />
+                      <stop offset="1" stop-color="#8f2945" />
+                    </linearGradient>
+                    <linearGradient id="cinema-app-screen" x1="0" y1="0" x2="0" y2="1">
+                      <stop stop-color="#ff967c" />
+                      <stop offset="1" stop-color="#d83254" />
+                    </linearGradient>
+                    <filter id="cinema-app-shadow" x="-.5" y="-.3" width="2" height="1.8">
+                      <feGaussianBlur in="SourceAlpha" stdDeviation="22" />
+                      <feOffset dy="24" />
+                      <feComponentTransfer>
+                        <feFuncA type="linear" slope=".48" />
+                      </feComponentTransfer>
+                      <feMerge>
+                        <feMergeNode />
+                        <feMergeNode in="SourceGraphic" />
+                      </feMerge>
+                    </filter>
+                  </defs>
+                  <path fill="url(#cinema-app-bg)" d="M0 0h1440v900H0z" />
+                  <circle cx="1067" cy="453" r="390" fill="#e35381" opacity=".15" />
+                  <circle cx="1054" cy="449" r="293" fill="none" stroke="#ffc2be" stroke-opacity=".25" />
+                  <circle cx="1054" cy="449" r="248" fill="none" stroke="#ffc2be" stroke-opacity=".14"
+                    stroke-dasharray="3 12" />
+                  <g class="cinema-app-device" filter="url(#cinema-app-shadow)" transform="rotate(8 1050 450)">
+                    <rect x="907" y="118" width="294" height="623" rx="43" fill="#0c0d13" stroke="#f1d8dc"
+                      stroke-opacity=".66" stroke-width="2" />
+                    <rect x="921" y="133" width="266" height="594" rx="33" fill="#f7f0ed" />
+                    <rect x="1008" y="143" width="93" height="18" rx="9" fill="#15151b" />
+                    <text x="949" y="194" fill="#252127" font-size="13" font-weight="700">9:41</text>
+                    <circle cx="1157" cy="188" r="9" fill="#e84a5d" opacity=".18" />
+                    <text x="949" y="243" fill="#7e6a71" font-size="11" letter-spacing="2">GOOD MORNING</text>
+                    <text x="949" y="278" fill="#252127" font-size="27" font-weight="800">Your day,</text>
+                    <text x="949" y="310" fill="#252127" font-size="27" font-weight="800">beautifully</text>
+                    <text x="949" y="342" fill="#e3485e" font-size="27" font-weight="800">in balance.</text>
+                    <rect x="946" y="370" width="218" height="188" rx="20" fill="url(#cinema-app-screen)" />
+                    <circle cx="1054" cy="464" r="61" fill="none" stroke="#ffe9dc" stroke-opacity=".38"
+                      stroke-width="1" />
+                    <circle cx="1054" cy="464" r="43" fill="none" stroke="#ffe9dc" stroke-opacity=".78"
+                      stroke-width="12" stroke-dasharray="190 80" transform="rotate(-90 1054 464)" />
+                    <text x="1021" y="460" fill="#fff" font-size="27" font-weight="800">72%</text>
+                    <text x="1015" y="483" fill="#fff" font-size="9" letter-spacing="1">YOUR FOCUS</text>
+                    <rect x="947" y="578" width="101" height="87" rx="14" fill="#fff" />
+                    <rect x="1060" y="578" width="103" height="87" rx="14" fill="#fff" />
+                    <circle cx="970" cy="603" r="8" fill="#f2bc64" />
+                    <path d="M961 634h69M961 645h48M1075 612h72M1075 628h54M1075 644h61" stroke="#bdb0b3"
+                      stroke-width="5" stroke-linecap="round" />
+                    <circle cx="971" cy="696" r="5" fill="#e3485e" />
+                    <circle cx="1019" cy="696" r="5" fill="#c6bdc2" />
+                    <circle cx="1067" cy="696" r="5" fill="#c6bdc2" />
+                    <circle cx="1115" cy="696" r="5" fill="#c6bdc2" />
+                  </g>
+                  <path d="M137 753h441" stroke="#f4d8c8" stroke-opacity=".2" />
+                  <text x="138" y="790" fill="#f3d9ce" font-size="12" letter-spacing="4">02 / MOBILE APPLICATIONS</text>
+                  <text x="1332" y="790" fill="#f3d9ce" font-size="12" letter-spacing="3">02 — 05</text>
+                </svg>
+              </div>
+              <div class="hero-cinema__scene hero-cinema__scene--brand">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="cinema-brand-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#e6d9c6" />
+                      <stop offset="1" stop-color="#f8eee0" />
+                    </linearGradient>
+                    <linearGradient id="cinema-brand-sun" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#ff805f" />
+                      <stop offset="1" stop-color="#d92735" />
+                    </linearGradient>
+                  </defs>
+                  <path fill="url(#cinema-brand-bg)" d="M0 0h1440v900H0z" />
+                  <path d="M0 0h1440v900H0z" fill="#33221f" opacity=".12" />
+                  <path d="M625 0h815v900H625z" fill="#faf2e7" />
+                  <text x="750" y="119" fill="#3c302b" font-size="13" font-weight="700" letter-spacing="5">EL—ICON /
+                    BRAND STUDY 014</text>
+                  <circle class="cinema-brand-orb" cx="1176" cy="373" r="232" fill="url(#cinema-brand-sun)" />
+                  <path d="M1040 484c92-39 155-121 185-245 77 103 104 217 50 323-87 37-184 23-235-78Z" fill="#f4cc84" />
+                  <text x="735" y="294" fill="#2b2521" font-size="87" font-weight="800" letter-spacing="-8">FORM</text>
+                  <text x="735" y="385" fill="#2b2521" font-size="87" font-weight="800"
+                    letter-spacing="-8">FOLLOWS</text>
+                  <text x="735" y="476" fill="#2b2521" font-size="87" font-weight="800"
+                    letter-spacing="-8">FEELING.</text>
+                  <path d="M748 527h477" stroke="#6b5549" stroke-opacity=".38" />
+                  <text x="749" y="565" fill="#675850" font-size="15">A distinct voice. A world of its own.</text>
+                  <path d="M748 622h116v63H748z" fill="#e23e38" />
+                  <path d="M874 622h116v63H874z" fill="#e7b45d" />
+                  <path d="M1000 622h116v63h-116z" fill="#3b6870" />
+                  <path d="M1126 622h116v63h-116z" fill="#332923" />
+                  <path d="M137 753h441" stroke="#3b2c26" stroke-opacity=".28" />
+                  <text x="138" y="790" fill="#46332d" font-size="12" letter-spacing="4">03 / GRAPHIC &amp; BRAND
+                    DESIGN</text>
+                  <text x="1332" y="790" fill="#46332d" font-size="12" letter-spacing="3">03 — 05</text>
+                </svg>
+              </div>
+              <div class="hero-cinema__scene hero-cinema__scene--experience">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="cinema-exp-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#081b21" />
+                      <stop offset=".58" stop-color="#12383a" />
+                      <stop offset="1" stop-color="#672838" />
+                    </linearGradient>
+                    <radialGradient id="cinema-exp-light">
+                      <stop stop-color="#89e0bf" stop-opacity=".85" />
+                      <stop offset="1" stop-color="#89e0bf" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <path fill="url(#cinema-exp-bg)" d="M0 0h1440v900H0z" />
+                  <circle cx="1070" cy="422" r="388" fill="url(#cinema-exp-light)" opacity=".42" />
+                  <path class="cinema-exp-path cinema-exp-path--one" d="M680 474c92-215 206-241 327-109s220 100 328-19"
+                    fill="none" stroke="#b5f6db" stroke-opacity=".45" stroke-width="2" />
+                  <path class="cinema-exp-path cinema-exp-path--two" d="M682 529c124-142 218-157 315-49s215 104 347-82"
+                    fill="none" stroke="#ff7565" stroke-opacity=".65" stroke-width="2" />
+                  <path d="M727 596c118-66 223-48 303 38s198 72 296-29" fill="none" stroke="#f4db9d"
+                    stroke-opacity=".54" stroke-width="2" />
+                  <g fill="#e7fff0">
+                    <circle cx="682" cy="474" r="8" />
+                    <circle cx="1007" cy="365" r="8" />
+                    <circle cx="1335" cy="346" r="8" />
+                    <circle cx="682" cy="529" r="8" />
+                    <circle cx="997" cy="480" r="8" />
+                    <circle cx="1344" cy="398" r="8" />
+                    <circle cx="727" cy="596" r="8" />
+                    <circle cx="1030" cy="634" r="8" />
+                    <circle cx="1326" cy="605" r="8" />
+                  </g>
+                  <path d="M737 154h516v505H737z" fill="#e9fff0" fill-opacity=".08" stroke="#e9fff0"
+                    stroke-opacity=".2" />
+                  <path d="M770 193h165M770 220h99" stroke="#e9fff0" stroke-opacity=".58" stroke-width="5"
+                    stroke-linecap="round" />
+                  <path d="M779 285h435v310H779z" fill="#102a2e" fill-opacity=".62" stroke="#c6ead9"
+                    stroke-opacity=".24" />
+                  <circle cx="997" cy="438" r="104" fill="none" stroke="#e9fff0" stroke-opacity=".22" />
+                  <circle cx="997" cy="438" r="71" fill="none" stroke="#b6f3d8" stroke-width="2" />
+                  <circle cx="997" cy="438" r="37" fill="#f16b60" />
+                  <path d="M997 367v-31M1068 438h31M997 509v31M926 438h-31" stroke="#c2f5df" stroke-width="2" />
+                  <path d="M1159 353h33M1159 373h58M1159 393h43M815 556h84" stroke="#a9dfca" stroke-opacity=".7"
+                    stroke-width="5" stroke-linecap="round" />
+                  <path d="M137 753h441" stroke="#f4d8c8" stroke-opacity=".2" />
+                  <text x="138" y="790" fill="#f3d9ce" font-size="12" letter-spacing="4">04 / DIGITAL EXPERIENCES</text>
+                  <text x="1332" y="790" fill="#f3d9ce" font-size="12" letter-spacing="3">04 — 05</text>
+                </svg>
+              </div>
+              <div class="hero-cinema__scene hero-cinema__scene--search">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="cinema-search-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#111820" />
+                      <stop offset=".58" stop-color="#1b2b36" />
+                      <stop offset="1" stop-color="#173d37" />
+                    </linearGradient>
+                    <linearGradient id="cinema-search-chart" x1="0" y1="1" x2="0" y2="0">
+                      <stop stop-color="#48d6a0" stop-opacity=".04" />
+                      <stop offset="1" stop-color="#48d6a0" stop-opacity=".6" />
+                    </linearGradient>
+                  </defs>
+                  <path fill="url(#cinema-search-bg)" d="M0 0h1440v900H0z" />
+                  <circle cx="1124" cy="427" r="384" fill="#39c898" opacity=".12" />
+                  <path d="M688 163h654v520H688z" fill="#f6f7f4" />
+                  <path d="M688 163h654v52H688z" fill="#e7e9e5" />
+                  <circle cx="715" cy="189" r="5" fill="#e2605c" />
+                  <circle cx="734" cy="189" r="5" fill="#e8b44e" />
+                  <circle cx="753" cy="189" r="5" fill="#59aa80" />
+                  <text x="745" y="273" fill="#343a39" font-size="15" font-weight="700" letter-spacing="4">BE SEEN. BE
+                    CHOSEN.</text>
+                  <rect x="744" y="299" width="540" height="65" rx="32" fill="#fff" stroke="#d4d8d2" stroke-width="2" />
+                  <circle cx="781" cy="331" r="11" fill="none" stroke="#7a8882" stroke-width="3" />
+                  <path d="m789 339 8 8" stroke="#7a8882" stroke-width="3" stroke-linecap="round" />
+                  <text x="818" y="337" fill="#6f7974" font-size="17">creative studio for ambitious brands</text>
+                  <path d="M744 397h480M744 423h369M744 449h418" stroke="#bdc7c1" stroke-width="8"
+                    stroke-linecap="round" />
+                  <rect x="744" y="483" width="258" height="143" rx="12" fill="#e8f4ed" />
+                  <text x="766" y="516" fill="#51715f" font-size="12" font-weight="700" letter-spacing="2">ORGANIC
+                    VISIBILITY</text>
+                  <text x="766" y="560" fill="#243a31" font-size="31" font-weight="800">+184%</text>
+                  <path d="M770 599 811 580l38 8 38-42 41 13 43-45" fill="none" stroke="#18a879" stroke-width="4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M1017 626V519l37 28 36-57 37 34 39-77 45 45" fill="none" stroke="url(#cinema-search-chart)"
+                    stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+                  <path class="cinema-search-line" d="M1017 626 1054 547l36-57 37 34 39-77 45 45" fill="none"
+                    stroke="#4aca99" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="1211" cy="449" r="7" fill="#fff" stroke="#4aca99" stroke-width="4" />
+                  <path d="M134 753h441" stroke="#f4d8c8" stroke-opacity=".2" />
+                  <text x="138" y="790" fill="#f3d9ce" font-size="12" letter-spacing="4">05 / SEO &amp; AI SEARCH
+                    OPTIMIZATION</text>
+                  <text x="1332" y="790" fill="#f3d9ce" font-size="12" letter-spacing="3">05 — 05</text>
+                </svg>
+              </div>
+              <div class="hero-cinema__shade"></div>
+              <div class="hero-cinema__grain"></div>
             </div>
-            <h2>Web Design</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
-              debitis rerum, magni voluptatem sed architecto placeat beatae
-              tenetur officia quod
+            <div data-v-3316bf51="" class="container hero-inner">
+              <div data-v-3316bf51="" class="hero-meta reveal is-revealed">
+                <span data-v-3316bf51="" class="meta-chip hc-badge-glass">
+                  <span data-v-3316bf51="" class="chip-dot">
+                  </span>
+                  Designing for ambitious ideas building what comes next
+                </span>
+                <span data-v-3316bf51="" class="meta-loc"><svg>
+                    Lagos · 11:55 WAT
+                </span>
+              </div>
+              <div data-v-3316bf51="" class="hero-main">
+
+                <h1 data-v-3316bf51="" class="hero-title masktext is-revealed" style="transform: translate(0px, 0px)">
+                  <!-- Line 1: Web Design. Mobile Apps. -->
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 200ms">Web</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 255ms">Design</span></span><span
+                    class="mt-word"><span class="mt-inner" style="transition-delay: 310ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                  <br>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 365ms">Mobile</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 420ms">Apps</span></span><span
+                    class="mt-word"><span class="mt-inner" style="transition-delay: 475ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                  <br data-v-3316bf51="" />
+
+                  <!-- Line 2: Brand Design. Digital experiences. -->
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 530ms">Graphic /
+                      Brand</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 585ms">design</span></span><span
+                    class="mt-word"><span class="mt-inner" style="transition-delay: 640ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 695ms">Digital</span></span>
+                  <span class="mt-word"><span class="mt-inner"
+                      style="transition-delay: 750ms">experiences</span></span><span class="mt-word"><span
+                      class="mt-inner" style="transition-delay: 805ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                  <br data-v-3316bf51="" />
+
+                  <!-- Line 3: SEO & AI-Search Optimization. -->
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 860ms">SEO</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 915ms">&amp;</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 970ms">AI-Search</span></span>
+                  <span class="mt-word"><span class="mt-inner"
+                      style="transition-delay: 1025ms">Optimization</span></span><span class="mt-word"><span
+                      class="mt-inner" style="transition-delay: 1080ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                  <br data-v-3316bf51="" />
+
+                  <!-- Line 4: Built with Code & Creative thinking. -->
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 1135ms">Built</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 1190ms">with</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 1245ms">Code</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 1300ms">&amp;</span></span>
+                  <span class="mt-word"><span class="mt-inner" style="transition-delay: 1355ms">Creative</span></span>
+                  <span class="mt-word"><span class="mt-inner"
+                      style="transition-delay: 1410ms">thinking</span></span><span class="mt-word"><span
+                      class="mt-inner" style="transition-delay: 1465ms"><span data-v-3316bf51=""
+                        class="dot-brand">.</span></span></span>
+                </h1>
+
+                <div data-v-3316bf51="" class="hero-calc reveal" style="
+                      transform: translate(0px, 0px);
+                      transition-delay: 400ms;
+                    ">
+                  <span data-v-3316bf51="" class="hc-badge">₦</span>
+                  <p data-v-3316bf51="" class="hc-title">
+                    Let’s shape your next idea
+                  </p>
+                  <p data-v-3316bf51="" class="hc-sub">
+                    Brand identity, graphic design and web development shaped
+                    around your goals.
+                  </p>
+                  <a data-v-3316bf51="" href="website-cost-calculator.html" class="btn btn-primary hc-btn">
+                    Get an Instant estimate
+                  </a>
+                </div>
+              </div>
+              <div data-v-3316bf51="" class="hero-foot reveal is-revealed" style="transition-delay: 500ms">
+                <p data-v-3316bf51="" class="hero-lead">
+                  A creative studio blending graphic design, thoughtful code
+                  and digital strategy to build brands and experiences people
+                  remember.
+                </p>
+                <div data-v-3316bf51="" class="hero-actions">
+                  <a data-v-3316bf51="" href="start_a_project.html" class="btn btn-primary">Start a project</a><a
+                    data-v-3316bf51="" href="website-design-cost-nigeria.html" class="btn btn-ghost">Discuss your
+                    project</a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div data-v-3316bf51="" class="trusted sec-dark">
+            <p data-v-3316bf51="" class="trusted-label">
+              What we bring together
             </p>
-          </div>
-          <div class="service-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/services.png"
-              />
+            <div data-v-3316bf51="" class="marquee" aria-hidden="true">
+              <div class="marquee-track">
+                <span class="marquee-item"><span class="dot" aria-hidden="true"></span> Brand
+                  systems</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Digital
+                  products</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Web
+                  experiences</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Visual
+                  identity</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Creative
+                  direction</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> UI / UX
+                  design</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Graphic
+                  design</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Frontend
+                  development</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Brand
+                  systems</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Digital
+                  products</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Web
+                  experiences</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Visual
+                  identity</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Creative
+                  direction</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> UI / UX
+                  design</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Graphic
+                  design</span><span class="marquee-item"><span class="dot" aria-hidden="true"></span> Frontend
+                  development</span>
+              </div>
             </div>
-            <h2>Web Design</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
-              debitis rerum, magni voluptatem sed architecto placeat beatae
-              tenetur officia quod
-            </p>
           </div>
-          <div class="service-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/services.png"
-              />
-            </div>
-            <h2>Web Design</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
-              debitis rerum, magni voluptatem sed architecto placeat beatae
-              tenetur officia quod
-            </p>
-          </div>
-          <div class="service-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/services.png"
-              />
-            </div>
-            <h2>Web Design</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
-              debitis rerum, magni voluptatem sed architecto placeat beatae
-              tenetur officia quod
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Service Section -->
 
-    <!-- Projects Section -->
-    <section id="projects">
-      <div class="projects container">
-        <div class="projects-header">
-          <h1 class="section-title">Recent <span>Projects</span></h1>
-        </div>
-        <div class="all-projects">
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Project 1</h1>
-              <h2>Coding is Love</h2>
-              <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad,
-                iusto cupiditate voluptatum impedit unde rem ipsa distinctio
-                illum quae mollitia ut, accusantium eius odio ducimus illo neque
-                atque libero non sunt harum? Ipsum repellat animi, fugit
-                architecto voluptatum odit et!
+          <section id="about" data-v-3316bf51="" class="section">
+            <div data-v-3316bf51="" class="container statement">
+              <p class="eyebrow reveal">
+                <span class="about-dot"></span>
+                About El-Icon
               </p>
+              <h2 data-v-3316bf51="" class="h-section statement-title masktext is-revealed">
+                We are the strategic partner behind startups that disrupt, companies that scale, and organizations that
+                lead. We deconstruct complex marketing challenges and rebuild them into clear strategies, compelling
+                stories, and high-performance campaigns that drive real business outcomes
+                <span class="dot-brand">.</span>
+              </h2>
+              <div data-v-3316bf51="" class="statement-cols reveal">
+                <p data-v-3316bf51="">
+                  We integrate brand strategy, digital presence, content, and performance marketing into a cohesive
+                  growth ecosystem enabling clearer communication, precise audience reach, and sustainable conversion of
+                  attention into business results.
+                </p>
+                <p data-v-3316bf51="">
+                  here strategy, design, and engineering converge creating a seamless growth engine that elevates
+                  communication, deepens engagement, and transforms interest into enduring success.
+                </p>
+              </div>
             </div>
-            <div class="project-img">
-              <img src="./img/img-1.png" alt="img" />
-            </div>
-          </div>
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Project 2</h1>
-              <h2>Coding is Love</h2>
-              <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad,
-                iusto cupiditate voluptatum impedit unde rem ipsa distinctio
-                illum quae mollitia ut, accusantium eius odio ducimus illo neque
-                atque libero non sunt harum? Ipsum repellat animi, fugit
-                architecto voluptatum odit et!
-              </p>
-            </div>
-            <div class="project-img">
-              <img src="./img/img-1.png" alt="img" />
-            </div>
-          </div>
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Project 3</h1>
-              <h2>Coding is Love</h2>
-              <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad,
-                iusto cupiditate voluptatum impedit unde rem ipsa distinctio
-                illum quae mollitia ut, accusantium eius odio ducimus illo neque
-                atque libero non sunt harum? Ipsum repellat animi, fugit
-                architecto voluptatum odit et!
-              </p>
-            </div>
-            <div class="project-img">
-              <img src="./img/img-1.png" alt="img" />
-            </div>
-          </div>
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Project 4</h1>
-              <h2>Coding is Love</h2>
-              <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad,
-                iusto cupiditate voluptatum impedit unde rem ipsa distinctio
-                illum quae mollitia ut, accusantium eius odio ducimus illo neque
-                atque libero non sunt harum? Ipsum repellat animi, fugit
-                architecto voluptatum odit et!
-              </p>
-            </div>
-            <div class="project-img">
-              <img src="./img/img-1.png" alt="img" />
-            </div>
-          </div>
-          <div class="project-item">
-            <div class="project-info">
-              <h1>Project 5</h1>
-              <h2>Coding is Love</h2>
-              <p>
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad,
-                iusto cupiditate voluptatum impedit unde rem ipsa distinctio
-                illum quae mollitia ut, accusantium eius odio ducimus illo neque
-                atque libero non sunt harum? Ipsum repellat animi, fugit
-                architecto voluptatum odit et!
-              </p>
-            </div>
-            <div class="project-img">
-              <img src="./img/img-1.png" alt="img" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Projects Section -->
+            <div data-v-3316bf51="" class="container stat-cards">
 
-    <!-- About Section -->
-    <section id="about">
-      <div class="about container">
-        <div class="col-left">
-          <div class="about-img">
-            <img src="./img/img-2.png" alt="img" />
-          </div>
-        </div>
-        <div class="col-right">
-          <h1 class="section-title">About <span>me</span></h1>
-          <h2>Front End Developer</h2>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-            Asperiores, velit alias eius non illum beatae atque repellat ratione
-            qui veritatis repudiandae adipisci maiores. At inventore
-            necessitatibus deserunt exercitationem cumque earum omnis ipsum rem
-            accusantium quis, quas quia, accusamus provident suscipit magni!
-            Expedita sint ad dolore, commodi labore nihil velit earum ducimus
-            nulla quae nostrum fugit aut, deserunt reprehenderit libero enim!
-          </p>
-          <a href="#" class="cta">Download Resume</a>
-        </div>
-      </div>
-    </section>
-    <!-- End About Section -->
+              <!-- Card 1: Projects and workspace -->
+              <article data-v-3316bf51="" class="stat-card reveal">
+                <div data-v-3316bf51="" class="stat-img unmask">
+                  <img data-v-3316bf51=""
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=90"
+                    alt="Professional digital workspace with laptop" loading="lazy" width="600" height="280" />
+                </div>
+                <div data-v-3316bf51="" class="stat-value">57+</div>
+                <p data-v-3316bf51="" class="stat-label">
+                  Real projects. Real results. Across brand, digital, and marketing.
+                </p>
+              </article>
 
-    <!-- Contact Section -->
-    <section id="contact">
-      <div class="contact container">
-        <div>
-          <h1 class="section-title">Contact <span>info</span></h1>
-        </div>
-        <div class="contact-items">
-          <div class="contact-item">
-            <div class="icon">
-              <img src="https://img.icons8.com/bubbles/100/000000/phone.png" />
-            </div>
-            <div class="contact-info">
-              <h1>Phone</h1>
-              <h2>+234 7060 60 1330</h2>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/new-post.png"
-              />
-            </div>
-            <div class="contact-info">
-              <h1>Email</h1>
-              <h2>yusufnasiru22@gmail.com</h2>
-              <h2>Elicon@gmail.com</h2>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="icon">
-              <img
-                src="https://img.icons8.com/bubbles/100/000000/map-marker.png"
-              />
-            </div>
-            <div class="contact-info">
-              <h1>Address</h1>
-              <h2>NNDC Mall, Kaduna, Nigeria</h2>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Contact Section -->
+              <!-- Card 2: Branding and creative design -->
+              <article data-v-3316bf51="" class="stat-card reveal" style="transition-delay: 80ms">
+                <div data-v-3316bf51="" class="stat-img unmask">
+                  <img data-v-3316bf51=""
+                    src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=90"
+                    alt="Creative branding and graphic design work" loading="lazy" width="600" height="280" />
+                </div>
+                <div data-v-3316bf51="" class="stat-value">40+</div>
+                <p data-v-3316bf51="" class="stat-label">
+                  A portfolio spanning brand identity, digital ecosystems, and growth marketing.
+                </p>
+              </article>
 
-    <!-- Footer -->
-    <section id="footer">
-      <div class="footer container">
-        <div class="brand">
-          <h1><span>Y</span>usuf <span>N</span>asiru</h1>
+              <!-- Card 3: Digital products and technology -->
+              <article data-v-3316bf51="" class="stat-card reveal" style="transition-delay: 160ms">
+                <div data-v-3316bf51="" class="stat-img unmask">
+                  <img data-v-3316bf51=""
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=90"
+                    alt="Digital team collaborating on technology projects" loading="lazy" width="600" height="280" />
+                </div>
+                <div data-v-3316bf51="" class="stat-value">98%</div>
+                <p data-v-3316bf51="" class="stat-label">
+                  From brand strategy to websites to high converting campaigns we've built and delivered it all.
+                </p>
+              </article>
+
+              <!-- Card 4: Awards and recognition -->
+              <article data-v-3316bf51="" class="stat-card reveal" style="transition-delay: 240ms">
+                <div data-v-3316bf51="" class="stat-img unmask">
+                  <img data-v-3316bf51="" src="https://images.unsplash.com/photo-1511795409834"
+                    alt="Award trophy representing achievement and recognition" loading="lazy" width="600"
+                    height="280" />
+                </div>
+                <div data-v-3316bf51="" class="stat-value">8+</div>
+                <p data-v-3316bf51="" class="stat-label">
+                  Industry awards and recognitions
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section id="work" data-v-3316bf51="" class="section sec-dark cases">
+            <div data-v-3316bf51="" class="container">
+              <div data-v-3316bf51="" class="cases-head">
+                <p data-v-3316bf51="" class="eyebrow reveal">
+                  Featured case studies
+                </p>
+                <p></p>
+                <p data-v-3316bf51="" class="cases-categories reveal">
+                  <span data-v-3316bf51="" class="">Branding</span><span data-v-3316bf51="" class="cat-sep"> /
+                  </span><span data-v-3316bf51="" class="">SEO Development</span><span data-v-3316bf51=""
+                    class="cat-sep"> /
+                  </span> <span data-v-3316bf51="" class="cat-active">Website Design</span><span data-v-3316bf51=""
+                    class="cat-sep"> / </span><span data-v-3316bf51="" class="">Graphic Design</span><span
+                    data-v-3316bf51="" class="cat-sep"> / </span><span data-v-3316bf51="" class="">
+                    Digital Marketing</span><span data-v-3316bf51="" class="cat-sep"> / </span><span data-v-3316bf51=""
+                    class="">Optimization &amp; Analytics</span><!---->
+                </p>
+              </div>
+              <div data-v-3316bf51="" class="cases-grid">
+                <a data-v-3316bf51="" href="https://codeicontechnologies.com/" target="_blank" rel="noopener noreferrer"
+                  class="case-card reveal">
+                  <div data-v-3316bf51="" class="case-media unmask">
+                    <img data-v-3316bf51="" src="assets/codeicon.webp" alt="CodeIcon Technologies website"
+                      loading="lazy" width="460" height="380" />
+                  </div>
+                  <h3 data-v-3316bf51="">
+                    CodeIcon Technologies
+                    <svg data-v-3316bf51="" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </h3>
+                  <p data-v-3316bf51="" class="case-sub">
+                    A scalable IT infrastructure, robust cybersecurity, and enterprise software solutions engineered for
+                    modern tech-driven businesses.
+                  </p>
+                </a>
+                <a data-v-3316bf51="" href="https://cofikragroup.com/" class="case-card reveal"
+                  style="transition-delay: 100ms">
+                  <div data-v-3316bf51="" class="case-media unmask">
+                    <img data-v-3316bf51="" src="assets/Cofrika.webp" alt="Cofikra" loading="lazy" width="460"
+                      height="380" />
+                  </div>
+                  <h3 data-v-3316bf51="">
+                    Cofikra
+                    <svg data-v-3316bf51="" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </h3>
+                  <p data-v-3316bf51="" class="case-sub">
+                    Empowering Africa's digital future, Cofrika Group leads the way in robotics, artificial
+                    intelligence, laptop manufacturing, and innovative tech solutions."
+                  </p>
+                </a>
+                </a><a data-v-3316bf51="" href="https://abagwana.codeicontechnologies.com" class="case-card reveal"
+                  style="transition-delay: 100ms">
+                  <div data-v-3316bf51="" class="case-media unmask">
+                    <img data-v-3316bf51="" src="assets/abagwana.webp" alt="Abagwana" loading="lazy" width="460"
+                      height="380" />
+                  </div>
+                  <h3 data-v-3316bf51="">
+                    Abagwana
+                    <svg data-v-3316bf51="" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </h3>
+                  <p data-v-3316bf51="" class="case-sub">
+                    A trusted Principal Contractor, that combine modern innovation with rigorous execution standards to
+                    ensure every project is completed safely, efficiently, and to the highest standards of quality.
+                  </p>
+                </a>
+              </div>
+              <div data-v-3316bf51="" class="cases-cta reveal">
+                <a data-v-90b46407="" data-v-3316bf51="" href="portfolio.html" class="arrow-link"><span
+                    data-v-90b46407="" class="al-label">Explore More Case Studies</span><span data-v-90b46407=""
+                    class="al-window" aria-hidden="true"><svg data-v-90b46407="" width="16" height="16"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true" class="al-a">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg><svg data-v-90b46407="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true" class="al-b">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg></span></a>
+              </div>
+            </div>
+          </section>
+
+
+          <section data-v-f087bfe2="" data-v-3316bf51="" class="phone-sec">
+            <div data-v-f087bfe2="" class="container phone-grid">
+              <div data-v-f087bfe2="" class="phone-stage reveal">
+                <div data-v-f087bfe2="" class="phone-tilt" style="transform: rotateY(0deg) rotateX(0deg)">
+                  <img data-v-f087bfe2="" src="assets/iphone-banking-app.png"
+                    alt="Front-facing smartphone displaying an El-Icon mobile app interface"
+                    class="phone-img anim-float-slow" width="720" height="1316" loading="lazy" />
+                </div>
+              </div>
+              <div data-v-f087bfe2="" class="phone-copy">
+                <section id="about" data-v-3316bf51="" class="section">
+                  <div data-v-3316bf51="" class="container statement">
+                    <p class="eyebrow reveal">
+                      <span class="about-dot"></span>
+                      Digital experiences
+                    </p>
+                    <h2 data-v-f087bfe2="" class="h-section masktext is-revealed">
+                      <span class="mt-word"><span class="mt-inner" style="transition-delay: 0ms">Design</span></span>
+                      <span class="mt-word"><span class="mt-inner" style="transition-delay: 60ms">that</span></span>
+                      <span class="mt-word"><span class="mt-inner" style="transition-delay: 120ms">works</span></span>
+                      <span class="mt-word"><span class="mt-inner"
+                          style="transition-delay: 180ms">everywhere</span></span><br data-v-f087bfe2="" /><span
+                        class="mt-word"><span class="mt-inner" style="transition-delay: 240ms">across</span></span>
+                      <span class="mt-word"><span class="mt-inner" style="transition-delay: 300ms">devices</span></span>
+                      <span class="mt-word"><span class="mt-inner" style="transition-delay: 360ms">and</span></span>
+                      <span class="mt-word"><span class="mt-inner"
+                          style="transition-delay: 420ms">people</span></span><span class="mt-word"><span
+                          class="mt-inner" style="transition-delay: 480ms"><span data-v-f087bfe2=""
+                            class="dot-brand">.</span></span></span>
+                    </h2>
+
+
+                    <p data-v-f087bfe2="" class="phone-lead reveal" style="transition-delay: 180ms">
+                      We design and build responsive websites, brand systems and
+                      digital products that bring your ideas to life — with
+                      clarity, care and attention to detail.
+                    </p>
+                    <ul data-v-f087bfe2="" class="phone-points reveal" style="transition-delay: 040ms">
+                      <li data-v-f087bfe2="">
+                        <svg data-v-f087bfe2="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM12 18h.01">
+                          </path>
+                        </svg>
+                        Responsive layouts for desktop, tablet and mobile
+                      </li>
+                      <li data-v-f087bfe2="">
+                        <svg data-v-f087bfe2="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                        Clear visual hierarchy and intuitive interactions
+                      </li>
+                      <li data-v-f087bfe2="">
+                        <svg data-v-f087bfe2="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        Clean, maintainable frontend implementation
+                      </li>
+                      <li data-v-f087bfe2="">
+                        <svg data-v-f087bfe2="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M3 3v18h18M7 15l4-6 4 3 5-8"></path>
+                        </svg>
+                        Consistent design systems across every screen
+                      </li>
+                    </ul>
+                    <div data-v-f087bfe2="" class="phone-actions reveal" style="transition-delay: 340ms">
+                      <a data-v-f087bfe2="" href="mobile-app-development.html" class="btn btn-primary">Build My
+                        App</a><a data-v-f087bfe2="" href="request-quote.html" class="btn btn-ghost">Get an App
+                        quote</a>
+                    </div>
+                    <!-- <div data-v-f087bfe2="" class="phone-proof reveal" style="transition-delay: 420ms">
+                      <span data-v-f087bfe2="" class="proof-label">Live on Google Play</span><a data-v-f087bfe2=""
+                        href="https://play.google.com/store/apps/details?id=app.dimensions.com" target="_blank"
+                        rel="noopener noreferrer" class="proof-chip"><svg data-v-f087bfe2="" width="15" height="15"
+                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM12 18h.01">
+                          </path>
+                        </svg>
+                        UI / UX studies
+                        <svg data-v-f087bfe2="" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M7 17L17 7M7 7h10v10"></path>
+                        </svg></a><a data-v-f087bfe2=""
+                        href="https://play.google.com/store/apps/details?id=com.priceam.app" target="_blank"
+                        rel="noopener noreferrer" class="proof-chip"><svg data-v-f087bfe2="" width="15" height="15"
+                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM12 18h.01">
+                          </path>
+                        </svg>
+                        Brand systems
+                        <svg data-v-f087bfe2="" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                          aria-hidden="true">
+                          <path d="M7 17L17 7M7 7h10v10"></path>
+                        </svg></a>
+                    </div> -->
+                  </div>
+                </section>
+
+
+              </div>
+            </div>
+          </section>
+
+
+          <section id="services" data-v-3316bf51="" class="section">
+            <div data-v-3316bf51="" class="container">
+              <div data-v-3316bf51="" class="wwd-head reveal">
+                <p data-v-3316bf51="" class="eyebrow">What we do</p>
+                <h2 data-v-3316bf51="" class="h-section">
+                  Integrated services
+                  <br>
+                  designed to move your <br>
+                  business forward<span data-v-3316bf51="" class="dot-brand">.</span>
+                </h2>
+              </div>
+              <div data-v-3316bf51="" class="wwd-stage">
+                <figure data-v-3316bf51="" class="wwd-side wwd-side-l unmask">
+                  <img data-v-3316bf51=""
+                    src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=85"
+                    alt="" loading="lazy" width="220" height="150" />
+                </figure>
+                <ul data-v-3316bf51="" class="wwd-list">
+                  <li data-v-3316bf51="" class="">
+                    <a data-v-3316bf51="" href="branding-creative.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">01</span><span data-v-3316bf51="" class="wwd-label">Brand Strategy</span></a>
+                  </li>
+                  <li data-v-3316bf51="" class="">
+                    <a data-v-3316bf51="" href="seo-services-in-nigeria.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">02</span><span data-v-3316bf51="" class="wwd-label">Digital Marketing</span></a>
+                  </li>
+                  <li data-v-3316bf51="" class="active">
+                    <a data-v-3316bf51="" href="web-design-in-nigeria.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">03</span><span data-v-3316bf51="" class="wwd-label">Web Development</span></a>
+                  </li>
+                  <li data-v-3316bf51="" class="">
+                    <a data-v-3316bf51="" href="mobile-app-development.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">04</span><span data-v-3316bf51="" class="wwd-label">Mobile App
+                        Development</span></a>
+                  </li>
+                  <li data-v-3316bf51="" class="">
+                    <a data-v-3316bf51="" href="seo-services-in-nigeria.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">05</span><span data-v-3316bf51="" class="wwd-label">SEO Development</span></a>
+                  </li>
+                  <li data-v-3316bf51="" class="">
+                    <a data-v-3316bf51="" href="seo-services-in-nigeria.html" class=""><span data-v-3316bf51=""
+                        class="wwd-n">06</span><span data-v-3316bf51="" class="wwd-label">Analytics &amp;
+                        Optimization</span></a>
+                  </li>
+                </ul>
+                <figure data-v-3316bf51="" class="wwd-side wwd-side-r unmask">
+                  <img data-v-3316bf51=""
+                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85"
+                    alt="" loading="lazy" width="220" height="150" />
+                </figure>
+              </div>
+              <div data-v-3316bf51="" class="wwd-cta reveal">
+                <a data-v-90b46407="" data-v-3316bf51="" href="affordable-website-design.html" class="arrow-link"><span
+                    data-v-90b46407="" class="al-label">Explore services</span><span data-v-90b46407=""
+                    class="al-window" aria-hidden="true"><svg data-v-90b46407="" width="16" height="16"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true" class="al-a">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg><svg data-v-90b46407="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true" class="al-b">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg></span></a>
+              </div>
+            </div>
+          </section>
+
+
+          <section data-v-7055e0cb="" data-v-3316bf51="" class="section">
+            <div data-v-7055e0cb="" class="container">
+              <div data-v-7055e0cb="" class="t-head reveal">
+                <p data-v-7055e0cb="" class="eyebrow">Our approach</p>
+                <h2 data-v-7055e0cb="" class="h-section">
+                  Trusted for the thinking <br>behind the work
+                  <span data-v-7055e0cb="" class="dot-brand">.</span>
+                </h2>
+              </div>
+              <div data-v-7055e0cb="" class="t-stage reveal">
+                <div data-v-7055e0cb="" class="t-quote-mark" aria-hidden="true">
+                  “
+                </div>
+                <figure data-v-7055e0cb="" class="t-card">
+                  <blockquote data-v-7055e0cb="">
+                    Since our new store launched, sales have increased by 50%.
+                    The checkout experience is seamless and our customers love
+                    it.
+                  </blockquote>
+                  <figcaption data-v-7055e0cb="">
+                    <strong data-v-7055e0cb="">El-Icon Studio</strong><span data-v-7055e0cb="" class="t-service">Studio
+                      principle</span>
+                  </figcaption>
+                </figure>
+                <div data-v-7055e0cb="" class="t-controls">
+                  <span data-v-7055e0cb="" class="t-counter"><b data-v-7055e0cb="">01</b>/03</span>
+                  <div data-v-7055e0cb="" class="t-arrows">
+                    <button data-v-7055e0cb="" aria-label="Previous testimonial">
+                      <svg data-v-7055e0cb="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" style="transform: rotate(180deg)">
+                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+                      </svg></button><button data-v-7055e0cb="" aria-label="Next testimonial">
+                      <svg data-v-7055e0cb="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!------------Ways to work together-------------->
+          <section data-v-3316bf51="" class="section">
+            <div data-v-3316bf51="" class="container">
+              <div data-v-3316bf51="" class="tiers-head reveal">
+                <p data-v-3316bf51="" class="eyebrow">
+                  Ways to work together
+                </p>
+                <h2 data-v-3316bf51="" class="h-section">
+                  No one-size-fits-all.
+                  <br> build around your goals, <br> your budget, your growth
+                  <span data-v-3316bf51="" class="dot-brand">.</span>
+                </h2>
+              </div>
+              <div data-v-3316bf51="" class="tiers">
+                <article data-v-3316bf51="" class="tier reveal">
+                  <h3 data-v-3316bf51="">Starter Website</h3>
+                  <p data-v-3316bf51="" class="tier-blurb">
+                    Business website for new businesses and SMEs
+                  </p>
+                  <ul data-v-3316bf51="">
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Website design up to 5 pages
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Royalty-free image sourcing
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Social media links + contact form integration
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Google optimised + page speed optimisation
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Website security + webmaster tool setup
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      1 month free website maintenance
+                    </li>
+                  </ul>
+                  <div data-v-3316bf51="" class="tier-price">
+                    ₦200,000<span data-v-3316bf51="">/project</span>
+                  </div>
+                  <a data-v-3316bf51="" href="request-quote.html" class="btn tier-btn btn-ghost">
+                    Get started
+                  </a>
+                </article>
+                <article data-v-3316bf51="" class="tier sec-dark featured reveal" style="transition-delay: 90ms">
+                  <h3 data-v-3316bf51="">Premium Package</h3>
+                  <p data-v-3316bf51="" class="tier-blurb">
+                    Conversion features: WhatsApp, booking, callbacks
+                  </p>
+                  <ul data-v-3316bf51="">
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Website design up to 15 pages, befitting structure
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Everything in Standard (SEO, security, speed)
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Call-to-action button setup
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      WhatsApp chat integration
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Request-callback + appointment booking forms
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      3 months free website maintenance
+                    </li>
+                  </ul>
+                  <div data-v-3316bf51="" class="tier-price">
+                    ₦650,000<span data-v-3316bf51="">/project</span>
+                  </div>
+                  <a data-v-3316bf51="" href="request-quote.html" class="btn tier-btn btn-primary">
+                    Get started
+                  </a>
+                </article>
+                <article data-v-3316bf51="" class="tier reveal" style="transition-delay: 180ms">
+                  <h3 data-v-3316bf51="">Ultimate Package</h3>
+                  <p data-v-3316bf51="" class="tier-blurb">
+                    Full SEO, a year of maintenance, backlinks
+                  </p>
+                  <ul data-v-3316bf51="">
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Website design — more than 15 pages
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Everything in Premium (WhatsApp, booking, CTAs)
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Full on-page search engine optimisation
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      Backlinks worth $100 included
+                    </li>
+                    <li data-v-3316bf51="">
+                      <svg data-v-3316bf51="" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" class="tier-check">
+                        <path d="M20 6L9 17l-5-5"></path>
+                      </svg>
+                      1 year free website maintenance
+                    </li>
+                  </ul>
+                  <div data-v-3316bf51="" class="tier-price">
+                    ₦1,000,000<span data-v-3316bf51="">/project</span>
+                  </div>
+                  <a data-v-3316bf51="" href="request-quote.html" class="btn tier-btn btn-ghost">
+                    Get started
+                  </a>
+                </article>
+              </div>
+              <p data-v-3316bf51="" class="tiers-note reveal">
+                Not sure which fits? Build your own price in the
+                <a data-v-3316bf51="" href="website-cost-calculator.html" class="">Website & App Cost Calculator</a>
+                instant ₦ estimate, no form-filling.
+              </p>
+            </div>
+          </section>
+
+          <!-----------Crafted with code and creativity-------------->
+          <section data-v-46dd7042="" data-v-3316bf51="" class="woven sec-dark">
+            <canvas data-v-46dd7042="" class="woven-canvas" aria-hidden="true"></canvas>
+            <div data-v-46dd7042="" class="woven-canvas" aria-hidden="true"></div>
+            <div data-v-46dd7042="" class="woven-overlay">
+              <p data-v-46dd7042="" class="eyebrow reveal">
+                Crafted with code and creativity
+              </p>
+              <h2 data-v-46dd7042="" class="woven-title masktext is-revealed">
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 120ms">Every</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 190ms">thread</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 040ms">of</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 330ms">your</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 400ms">brand,</span></span><br>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 470ms">woven</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 540ms">into</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 610ms">one</span></span>
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 680ms">experience<span
+                      data-v-46dd7042="" class="dot-brand">.</span></span></span><span class="mt-word"><span
+                    class="mt-inner" style="transition-delay: 750ms"></span></span>
+              </h2>
+              <p data-v-46dd7042="" class="woven-sub reveal" style="transition-delay: 040ms">
+                Move your cursor through the weave — then imagine what we can
+                build for you.
+              </p>
+              <div data-v-46dd7042="" class="woven-actions reveal" style="transition-delay: 360ms">
+                <a data-v-46dd7042="" href="start_a_project.html" class="btn btn-primary">Start your project</a><a
+                  data-v-46dd7042="" href="portfolio.html" class="btn woven-ghost">
+                  Explore Our work
+                  <svg data-v-46dd7042="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg></a>
+              </div>
+            </div>
+          </section>
+
+          <!------------Good to know-------------->
+          <section data-v-3316bf51="" class="section faq-sec">
+            <div data-v-3316bf51="" class="container faq-grid">
+              <div data-v-3316bf51="" class="reveal">
+                <p data-v-3316bf51="" class="eyebrow">Good to know</p>
+                <h2 data-v-3316bf51="" class="h-section">
+                  Everything you need to ask before hiring a website designer<span data-v-3316bf51=""
+                    class="dot-brand">.</span>
+                </h2>
+                <p data-v-3316bf51="" class="faq-copy">
+
+                  Everyone can build you a website.
+                  We build you an advantage.
+                  El-Icon is where web design / Graphic Design in Nigeria meets e-commerce power,
+                  search dominance, and brand identity that sticks.
+                  It's why businesses grow on what we build
+                  because we build with transparent pricing,
+                  honest deadlines, and SEO in our DNA.
+                </p>
+                <p data-v-3316bf51="" class="faq-copy">
+                  We collaborate remotely with clients across Nigeria and
+                  beyond through email, calls and shared project files.
+                </p>
+              </div>
+              <div data-v-3316bf51="">
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    How much does a project cost?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Professional web design at El-Icon starts at ₦200,000 for a 5-page
+                    Starter website, ₦450,000 for the Standard package (up to 10 pages with basic SEO),
+                    ₦650,000 for Premium (WhatsApp, booking and callback integrations),
+                    and ₦1,000,000 for Ultimate with a full year of maintenance.
+                    Custom platforms start at ₦2,500,000.
+                  </p>
+                </details>
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    How long does a project take?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    A standard business website takes 1–2 weeks,
+                    custom builds 2–4 weeks, and e-commerce projects 4–6 weeks
+                    assuming content is supplied promptly. Every El-Icon project
+                    follows a four-step process: discovery, design, development and launch.
+                  </p>
+                </details>
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Why is El-Icon one of the best web design agencies in Nigeria?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    We connect visual design with practical development, so
+                    identity, interface design and implementation work
+                    together rather than feeling disconnected.
+                  </p>
+                </details>
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you build e-commerce websites with Nigerian payment gateways?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes — we integrate Paystack, Flutterwave and bank transfer into
+                    conversion-focused online stores, with inventory management, order
+                    notifications and store SEO included.
+                  </p>
+                </details>
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Will my website rank on Google?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Every El-Icon website is built SEO-first: clean semantic HTML,
+                    fast loading, structured data and keyword-mapped pages.
+                    We also offer dedicated SEO services in Nigeria for businesses
+                    that want to dominate their search results.
+                  </p>
+                </details>
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you offer website maintenance and support?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes. Every package includes free support
+                    (1–6 months depending on tier), and ongoing web maintenance
+                    plans keep your site updated, backed up and secure after that.
+                  </p>
+                </details>
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you offer both design and development?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes. Graphic design, brand identity, UI/UX and frontend
+                    development can be combined or delivered separately
+                    depending on your needs.
+                  </p>
+                </details>
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you offer website maintenance and support?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes. Every package includes free support (
+                    1–6 months depending on tier), and ongoing web maintenance
+                    plans keep your site updated, backed up and secure after that.
+                  </p>
+                </details>
+
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Can you work with my existing brand?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes. We can work within your existing guidelines or help
+                    establish a new visual direction if the brand needs a
+                    refresh.
+                  </p>
+                </details>
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">Can we work remotely?</summary>
+                  <p data-v-3316bf51="">
+                    Yes. We work remotely through email, calls and shared
+                    files, with agreed milestones and review points.
+                  </p>
+                </details>
+
+
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you design websites for businesses outside Nigeria?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Absolutely. El-Icon works with clients in Abuja, Port Harcourt,
+                    Ibadan, Kano and across Nigeria — and internationally.
+                    Projects run smoothly over WhatsApp, video calls and email,
+                    with the same delivery standard as our Lagos clients.
+                  </p>
+                </details>
+
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    What is included in your web design packages?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Every El-Icon package includes custom design,
+                    mobile responsiveness, SSL security, basic on-page SEO,
+                    a content management system you can edit yourself, and a
+                    handover session no hidden fees.
+                  </p>
+                </details>
+
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">
+                    Do you offer payment plans?
+                  </summary>
+                  <p data-v-3316bf51="">
+                    Yes most projects split into an upfront deposit and a balance at
+                    launch, and larger engagements can be staged by milestone. Request
+                    a quote and we will structure payments around your cash flow.
+                  </p>
+                </details>
+
+                <details data-v-3316bf51="" class="faq-item reveal">
+                  <summary data-v-3316bf51="">How do I get started?</summary>
+                  <p data-v-3316bf51="">
+                    Send a short description of the project and any references
+                    you have. We will clarify the scope, timeline and quote
+                    before work begins.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          <!------------INSIGHT-------------->
+          <!-- <section id="insights" data-v-3316bf51="" class="section blog-strip">
+            <div data-v-3316bf51="" class="container">
+              <div data-v-3316bf51="" class="row-head reveal">
+                <div data-v-3316bf51="">
+                  <p data-v-3316bf51="" class="eyebrow">INSIGHT</p>
+                  <h2 data-v-3316bf51="" class="h-section">
+                    From the blog
+                  </h2>
+                </div>
+                <a data-v-90b46407="" data-v-3316bf51="" href="blog.html" class="arrow-link"><span data-v-90b46407=""
+                    class="al-label">All articles</span><span data-v-90b46407="" class="al-window"
+                    aria-hidden="true"><svg data-v-90b46407="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true" class="al-a">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg><svg data-v-90b46407="" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true" class="al-b">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg></span></a>
+              </div>
+              <nav data-v-3316bf51="" class="guide-links reveal" aria-label="Explore topics guides">
+                <span data-v-3316bf51="" class="gl-label">Explore topics</span>
+                <a data-v-3316bf51="" href="how-much-does-a-web-designer-charge-in-nigeria.html" class="">How much a web
+                  designer charges in Nigeria</a>
+                <a data-v-3316bf51="" href="what-is-web-design.html" class="">What is web design</a>
+                <a data-v-3316bf51="" href="web-design-in-nigeria.html" class="">Web Design in Nigeria</a>
+                <a data-v-3316bf51="" href="top-website-design-company-in-nigeria.html" class="">Choosing a website
+                  design company</a>
+                <a data-v-3316bf51="" href="website-design-cost-nigeria.html" class="">What websites cost in Nigeria</a>
+              </nav>
+              <div data-v-3316bf51="" class="grid-3">
+                <a data-v-3316bf51="" href="app-or-mobile-website-guide.html" class="card blog-card reveal">
+                  <div data-v-3316bf51="" class="blog-media unmask">
+                    <img data-v-3316bf51=""
+                      src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=85"
+                      alt="Do You Need an App or Just a Better Mobile Website" loading="lazy" width="400"
+                      height="220" />
+                  </div>
+                  <span data-v-3316bf51="" class="svc-tag">Comparisons</span>
+                  <h3 data-v-3316bf51="">
+                    Do You Need an App or Just a Better Mobile Website? A Guide for Nigerian Businesses
+                  </h3>
+                  <time data-v-3316bf51="" datetime="2004-09-20 01:40:05">20 October 2026</time>
+                </a>
+
+                <a data-v-3316bf51="" href="app-development-cost-guide.html" class="card blog-card reveal"
+                  style="transition-delay: 90ms">
+                  <div data-v-3316bf51="" class="blog-media unmask">
+                    <img data-v-3316bf51=""
+                      src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=85"
+                      alt="How Much Does it Cost to Hire a Web Designer in Nigeria" loading="lazy" width="400"
+                      height="220" />
+                  </div>
+                  <span data-v-3316bf51="" class="svc-tag">Pricing</span>
+                  <h3 data-v-3316bf51="">How Much Does it Cost to Hire a Web Designer in Nigeria</h3>
+                  <time data-v-3316bf51="" datetime="2004-09-20 01:40:05">10 November 2026</time>
+                </a>
+
+                <a data-v-3316bf51="" href="google-business-profile-guide.html" class="card blog-card reveal"
+                  style="transition-delay: 180ms">
+                  <div data-v-3316bf51="" class="blog-media unmask">
+                    <img data-v-3316bf51=""
+                      src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=900&q=85"
+                      alt="Google Business Profile Optimization" loading="lazy" width="400" height="220" />
+                  </div>
+                  <span data-v-3316bf51="" class="svc-tag">SEO</span>
+                  <h3 data-v-3316bf51="">
+                    Google Business Profile Optimization: The Complete Setup Guide
+                  </h3>
+                  <time data-v-3316bf51="" datetime="2004-09-09 20:21:04">20 December 2026</time>
+                </a>
+              </div>
+            </div>
+          </section> -->
+
+          <!------------Tools &amp; technologies-------------->
+          <section data-v-55083504="" data-v-3316bf51="" class="tech-band">
+            <div data-v-55083504="" class="dot-grid" aria-hidden="true"></div>
+            <div data-v-55083504="" class="container tech-inner">
+              <span data-v-55083504="" class="tech-badge reveal"><svg data-v-55083504="" width="14" height="14"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+                Tools &amp; technologies
+              </span>
+              <h2 data-v-55083504="" class="h-section masktext is-revealed">
+                Why learn a new, complicated tool when we can build on what you already trust? We use the world's most
+                reliable platforms,
+                so your website is fast, secure, easy to manage, and never held hostage by any agency including ours
+                <span class="mt-word"><span class="mt-inner" style="transition-delay: 540ms"><span data-v-55083504=""
+                      class="dot-brand">.</span></span>
+                </span>
+              </h2>
+              <p data-v-55083504="" class="tech-sub reveal" style="transition-delay: 160ms">
+                From WordPress and modern JavaScript stacks to
+                payment gateways integrated seamlessly into every build.
+              </p>
+              <div data-v-55083504="" class="tech-cta reveal" style="transition-delay: 240ms">
+                <a data-v-55083504="" href="start_a_project.html" class="btn btn-primary">Get Started</a>
+              </div>
+              <div data-v-55083504="" class="rows" aria-hidden="true">
+                <div data-v-55083504="" class="row-clip">
+                  <div data-v-55083504="" class="row-track track-left">
+                    <span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                        </path>
+                      </svg>
+                      WordPress</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path>
+                      </svg>
+                      Vue.js</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path>
+                      </svg>
+                      React</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5"></path>
+                      </svg>
+                      Laravel</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M3 4h2l2.6 12.2A2 2 0 0 0 9.6 18h8.9a2 2 0 0 0 2-1.6L22 8H6M10 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      WooCommerce</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M3 4h2l2.6 12.2A2 2 0 0 0 9.6 18h8.9a2 2 0 0 0 2-1.6L22 8H6M10 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      Shopify</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M12 2a10 10 0 1 0 0 20 2.5 2.5 0 0 0 1.8-4.2c-.5-.6 0-1.8.9-1.8H17a5 5 0 0 0 5-5c0-5-4.5-9-10-9zM7.5 11a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM12 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM16.5 11a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      Figma</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                        </path>
+                      </svg>
+                      WordPress</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path>
+                      </svg>
+                      Vue.js</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path>
+                      </svg>
+                      React</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5"></path>
+                      </svg>
+                      Laravel</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M3 4h2l2.6 12.2A2 2 0 0 0 9.6 18h8.9a2 2 0 0 0 2-1.6L22 8H6M10 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      WooCommerce</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M3 4h2l2.6 12.2A2 2 0 0 0 9.6 18h8.9a2 2 0 0 0 2-1.6L22 8H6M10 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 22a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      Shopify</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M12 2a10 10 0 1 0 0 20 2.5 2.5 0 0 0 1.8-4.2c-.5-.6 0-1.8.9-1.8H17a5 5 0 0 0 5-5c0-5-4.5-9-10-9zM7.5 11a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM12 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM16.5 11a1 1 0 1 0 0-2 1 1 0 0 0 0 2z">
+                        </path>
+                      </svg>
+                      Figma</span>
+                  </div>
+                </div>
+                <div data-v-55083504="" class="row-clip">
+                  <div data-v-55083504="" class="row-track track-right">
+                    <span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16" height="16"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      </svg>
+                      Paystack</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                      </svg>
+                      Flutterwave</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M3 3v18h18M7 15l4-6 4 3 5-8"></path>
+                      </svg>
+                      Google Analytics</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.35-4.35"></path>
+                      </svg>
+                      Search Console</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6">
+                        </path>
+                      </svg>
+                      Mailchimp</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                      </svg>
+                      WhatsApp Business</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      </svg>
+                      Cloudflare</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      </svg>
+                      Paystack</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                      </svg>
+                      Flutterwave</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M3 3v18h18M7 15l4-6 4 3 5-8"></path>
+                      </svg>
+                      Google Analytics</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.35-4.35"></path>
+                      </svg>
+                      Search Console</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6">
+                        </path>
+                      </svg>
+                      Mailchimp</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path
+                          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                      </svg>
+                      WhatsApp Business</span><span data-v-55083504="" class="chip"><svg data-v-55083504="" width="16"
+                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="chip-ico">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      </svg>
+                      Cloudflare</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
         </div>
-        <h2>Your Complete Web Solution</h2>
-        <div class="social-icon">
-          <div class="social-item">
-            <a href="#"
-              ><img
-                src="https://img.icons8.com/bubbles/100/000000/facebook-new.png"
-            /></a>
+      </main>
+
+      <!------------Footer-------------->
+      <footer id="contact" data-v-b6cd5984="" class="footer">
+        <div data-v-b6cd5984="" class="container">
+          <div data-v-b6cd5984="" class="footer-grid">
+
+            <!-- Column 1: Brand & Socials -->
+            <div data-v-b6cd5984="" class="footer-brand">
+              <a data-v-b6cd5984="" href="index.html" class="rou-wrap" aria-label="El-Icon Studio, home"
+                aria-current="page">
+                <img data-v-b6cd5984="" src="assets/elicon-logo2.svg" alt="El-Icon Studio" width="180" height="48" />
+              </a>
+              <p class="text-muted" data-v-b6cd5984="">
+                We don't just build websites we engineer digital domination.
+                From Lagos to the World, we craft sites that command attention,
+                earn trust, and print profit.
+              </p>
+              <div class="socials" data-v-b6cd5984="">
+                <a href="https://www.facebook.com/share/1GEmaiGGuj" target="_blank" rel="noopener noreferrer"
+                  aria-label="El-Icon on Facebook" data-v-b6cd5984="">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"
+                    data-v-b6cd5984="">
+                    <path
+                      d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"
+                      data-v-b6cd5984=""></path>
+                  </svg>
+                </a>
+                <a href="https://www.instagram.com/el_nasiir" target="_blank" rel="noopener noreferrer"
+                  aria-label="El-Icon on Instagram" data-v-b6cd5984="">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" aria-hidden="true" data-v-b6cd5984="">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="5" data-v-b6cd5984=""></rect>
+                    <circle cx="12" cy="12" r="4" data-v-b6cd5984=""></circle>
+                    <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none" data-v-b6cd5984=""></circle>
+                  </svg>
+                </a>
+                <a href="https://x.com/elnasir1330" target="_blank" rel="noopener noreferrer" aria-label="El-Icon on X"
+                  data-v-b6cd5984="">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"
+                    data-v-b6cd5984="">
+                    <path
+                      d="M17.6 3h3l-6.7 7.7L21.8 21h-6.2l-4.8-6.3L5.2 21h-3l7.2-8.2L2.4 3h6.3l4.4 5.8L17.6 3zm-1.1 16.2h1.7L7.7 4.7H5.9l10.6 14.5z"
+                      data-v-b6cd5984=""></path>
+                  </svg>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="El-Icon on Medium" data-v-b6cd5984="">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"
+                    data-v-b6cd5984="">
+                    <ellipse cx="7" cy="12" rx="4.5" ry="6" data-v-b6cd5984=""></ellipse>
+                    <ellipse cx="16.5" cy="12" rx="2.2" ry="5.4" data-v-b6cd5984=""></ellipse>
+                    <ellipse cx="21" cy="12" rx="1" ry="4.8" data-v-b6cd5984=""></ellipse>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Column 2: Company -->
+            <nav data-v-b6cd5984="" class="footer-col" aria-label="Company">
+              <h3 data-v-b6cd5984="">COMPANY</h3>
+              <a data-v-b6cd5984="" href="#top" class="router-link-active router-link-exact-active"
+                aria-current="page">Home</a>
+              <a data-v-b6cd5984="" href="about.html" class="">About Us</a>
+              <a data-v-b6cd5984="" href="portfolio.html" class="">Portfolio</a>
+              <!-- <a data-v-b6cd5984="" href="#contact" class="">Refer &amp; Earn 20%</a> -->
+              <!-- <a data-v-b6cd5984="" href="#contact" class="">Web Design Lagos</a>
+              <a data-v-b6cd5984="" href="#contact" class="">Web Design Abuja</a>
+              <a data-v-b6cd5984="" href="#contact" class="">Web Design Port Harcourt</a> -->
+              <a data-v-b6cd5984="" href="affordable-website-design.html" class="">Packages</a>
+              <!-- <a data-v-b6cd5984="" href="blog.html" class="">Blog</a> -->
+              <a data-v-b6cd5984="" href="contact.html" class="">Contact Us</a>
+            </nav>
+
+            <!-- Column 3: Services -->
+            <nav data-v-b6cd5984="" class="footer-col" aria-label="Services">
+              <h3 data-v-b6cd5984="">SERVICES</h3>
+              <a data-v-b6cd5984="" href="web-design-in-nigeria.html" class="">Web Design Nigeria</a>
+              <a data-v-b6cd5984="" href="ecommerce-website-designer.html" class="">eCommerce</a>
+              <a data-v-b6cd5984="" href="ui-ux.html" class="">UI/UX Design</a>
+              <a data-v-b6cd5984="" href="branding-creative.html" class="">Branding &amp; Creative</a>
+              <a data-v-b6cd5984="" href="graphic-designers.html" class="">Graphic Design</a>
+              <a data-v-b6cd5984="" href="seo-services-in-nigeria.html" class="">SEO Services</a>
+              <a data-v-b6cd5984="" href="motion-graphics-service.html" class="">Motion Graphics</a>
+              <a data-v-b6cd5984="" href="convert-website-to-app.html" class="">Convert Website to App</a>
+              <a data-v-b6cd5984="" href="mobile-app-development.html" class="">Mobile App Development</a>
+              <a data-v-b6cd5984="" href="website-maintenance-nigeria.html" class="">Website Maintenance</a>
+              <a data-v-b6cd5984="" href="google-ads-management-nigeria.html" class="">Google Ads / PPC</a>
+              <a data-v-b6cd5984="" href="social-media-marketing-nigeria.html" class="">Social Media Marketing</a>
+              <a data-v-b6cd5984="" href="content-marketing-nigeria.html" class="">Content Marketing</a>
+              <a data-v-b6cd5984="" href="software-development-nigeria.html" class="">Software Development</a>
+              <a data-v-b6cd5984="" href="outsource-web-development-nigeria.html" class="">Outsources to Nigeria</a>
+            </nav>
+
+            <!-- Column 4: Free Tools -->
+            <nav data-v-b6cd5984="" class="footer-col" aria-label="Free tools">
+              <h3 data-v-b6cd5984="">FREE TOOLS</h3>
+              <a data-v-b6cd5984="" href="tools.html" class="">All Free Tools</a>
+              <a data-v-b6cd5984="" href="free-invoice-generator.html" class="">Invoice Generator</a>
+              <a data-v-b6cd5984="" href="website-cost-calculator.html" class="">Cost Calculator</a>
+              <a data-v-b6cd5984="" href="website-design-cost-nigeria.html" class="">Website Cost Guide</a>
+            </nav>
+
+            <!-- Column 5: Get In Touch -->
+            <div data-v-b6cd5984="" class="footer-col">
+              <h3 data-v-b6cd5984="">GET IN TOUCH</h3>
+              <a data-v-b6cd5984="" href="https://wa.me/2347060601330" target="_blank"
+                rel="noopener noreferrer">WhatsApp: +234 706 060 1330</a>
+              <a data-v-b6cd5984="" href="mailto:elicon001@gmail.com">elicon001@gmail.com</a>
+              <span data-v-b6cd5984="" class="text-faint">Nigeria</span>
+            </div>
+
           </div>
-          <div class="social-item">
-            <a href="#"
-              ><img
-                src="https://img.icons8.com/bubbles/100/000000/instagram-new.png"
-            /></a>
+
+          <!-- Industries Bottom Section -->
+          <nav data-v-b6cd5984="" class="footer-industries" aria-label="Industries">
+            <h3 data-v-b6cd5984="">INDUSTRIES</h3>
+            <div data-v-b6cd5984="" class="fi-links">
+              <a data-v-b6cd5984="" href="church-website-design.html" class="">Churches &amp; Ministries</a>
+              <a data-v-b6cd5984="" href="hospital-website-design.html" class="">Hospitals &amp; Healthcare</a>
+              <a data-v-b6cd5984="" href="real-estate-website-design.html" class="">Real Estate &amp; Property</a>
+              <a data-v-b6cd5984="" href="hotel-website-design.html" class="">Hotels &amp; Hospitality</a>
+              <a data-v-b6cd5984="" href="restaurant-website-design.html" class="">Restaurants &amp; Food</a>
+              <a data-v-b6cd5984="" href="logistics-website-design.html" class="">Logistics &amp; Haulage</a>
+              <a data-v-b6cd5984="" href="ngo-website-design.html" class="">NGOs &amp; Foundations</a>
+              <a data-v-b6cd5984="" href="travel-agency-website.html" class="">Travel &amp; Tourism</a>
+              <a data-v-b6cd5984="" href="oil-and-gas-website-design.html" class="">Oil, Gas &amp; Energy</a>
+              <a data-v-b6cd5984="" href="fintech-website-design.html" class="">Fintech &amp; Financial Services</a>
+              <a data-v-b6cd5984="" href="fashion-ecommerce-website.html" class="">Fashion &amp; Retail</a>
+              <a data-v-b6cd5984="" href="salon-website-design.html" class="">Salons, Spas &amp; Barbers</a>
+              <a data-v-b6cd5984="" href="website-design-by-industry.html" class="fi-all">See all industries</a>
+            </div>
+          </nav>
+
+          <!-- Footer Bottom Bar -->
+          <div data-v-b6cd5984="" class="footer-bottom">
+            <span data-v-b6cd5984="">© 2026 El-Icon Studio - RC 7420930. All rights reserved.</span>
+            <span data-v-b6cd5984="" class="text-faint mono">WHERE STRATEGY BECOMES SALES</span>
           </div>
-          <div class="social-item">
-            <a href="#"
-              ><img src="https://img.icons8.com/bubbles/100/000000/twitter.png"
-            /></a>
-          </div>
-          <div class="social-item">
-            <a href="#"
-              ><img src="https://img.icons8.com/bubbles/100/000000/behance.png"
-            /></a>
-          </div>
+
         </div>
-        <p>Copyright © 2025 El-Icon. All rights reserved</p>
-      </div>
-    </section>
-    <!-- End Footer -->
-    <script src="./app.js"></script>
-  </body>
+      </footer>
+    </div>
+  </div>
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/2347060601330?text=Hello%20El-Icon%20Studio,%20I'd%20like%20to%20discuss%20a%20project."
+    target="_blank" rel="noopener noreferrer" class="whatsapp-float-btn" aria-label="Chat with us on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+    </svg>
+  </a>
+  <script src="script.js" defer></script>
+</body>
+
 </html>
